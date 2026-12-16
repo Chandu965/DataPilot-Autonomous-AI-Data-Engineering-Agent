@@ -31,6 +31,8 @@ It aims to ingest, profile, clean, transform, validate and model raw datasets in
 - PySpark
 - Azure OpenAI
 - Agentic AI
+- SQL
+- Data Engineering
 
 ## Planned Architecture
 
